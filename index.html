@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Student Utility Web App - A responsive educational toolkit with grade calculator, palindrome checker, number analyzer, and login demo.">
+    <meta name="keywords" content="student, calculator, utility, tools, education, learning, JavaScript">
+    <meta name="author" content="Smart Student Team">
+    <meta name="theme-color" content="#0d2936">
+    <meta property="og:title" content="Smart Student Utility Web App">
+    <meta property="og:description" content="Educational tools for students and coders">
+    <meta property="og:type" content="website">
+    
+    <title>Smart Student Utility Web App - Educational Toolkit</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Skip to main content link for accessibility -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- Header with navigation -->
+<header class="page-header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="navbar-logo" title="Home">🎓 Smart Student Utility</a>
+        <button id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+        <ul class="nav-menu" role="list">
+            <li role="listitem"><a href="#main-content" title="Tools">Tools</a></li>
+            <li role="listitem"><a href="#about" title="About">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Main content area -->
+<main id="main-content" class="main-content" role="main">
+    <article class="hero" role="region" aria-label="Hero section">
+        <video autoplay muted loop playsinline class="hero-video" aria-hidden="true">
+            <source src="https://media.istockphoto.com/id/144937718/video/social-media-chart-inside.mp4?s=mp4-640x640-is&k=20&c=U0q0oFOvP8xaJ7MZCzUbJLYIK7KbxUYwT1h_XrIC1XM=" type="video/mp4">
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Smart Student Utility Web App</h1>
+            <p class="hero-subtitle">A responsive educational toolkit crafted for students and coders alike.</p>
+        </div>
+    </article>
+
+    <section id="tools" class="cards" role="region" aria-label="Educational tools">
+        <a class="card-link" href="grade.html" role="listitem" title="Calculates student grades based on marks">
+            <h3>Student Grade Calculator</h3>
+            <p>Calculate total, average and grade for a student based on five marks.</p>
+        </a>
+        <a class="card-link" href="palindrome.html" role="listitem" title="Checks if words are palindromes">
+            <h3>Palindrome Checker</h3>
+            <p>Check whether a word or phrase reads the same backward.</p>
+        </a>
+        <a class="card-link" href="number.html" role="listitem" title="Analyzes number properties">
+            <h3>Number Analyzer</h3>
+            <p>Find out if a number is positive/negative, even/odd and list a sequence.</p>
+        </a>
+        <a class="card-link" href="login.html" role="listitem" title="Demo login page">
+            <h3>Simple Login</h3>
+            <p>Demo login page with hardcoded credentials &ndash; admin / 12345.</p>
+        </a>
+    </section>
+
+    <section id="about" class="info-section" role="region" aria-label="About section">
+        <h2>About the Utility</h2>
+        <article>
+            <p>This web application gathers a set of simple yet powerful tools that help students and learners practice JavaScript logic and everyday computational tasks. It is built using plain HTML, CSS, and JavaScript.</p>
+            <h3>Key Features</h3>
+            <ul role="list">
+                <li role="listitem">Open-source and static, runs entirely in your browser.</li>
+                <li role="listitem">Designed for educational use and quick demonstrations.</li>
+            </ul>
+        </article>
+    </section>
+
+</main>
+
+
+
+<!-- External JS -->
+<script src="script.js"></script>
+</body>
+</html>
